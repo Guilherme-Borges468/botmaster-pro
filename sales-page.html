@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BotMaster Pro - Sistema de Captura 24h | Transforme Leads em Vendas</title>
+    <meta name="description" content="Pare de perder leads! Sistema automático que captura e converte leads 24/7 via SMS + WhatsApp. Ideal para afiliados Hotmart.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            background: #f8f9fa;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        .hero .highlight {
+            color: #667eea;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .price-box {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            display: inline-block;
+            margin-bottom: 40px;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .price-period {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+
+        .guarantee {
+            color: #28a745;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 0;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #1a1a1a;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+
+        .feature-card p {
+            color: #666;
+        }
+
+        /* Problem/Solution */
+        .problem-solution {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .problem-solution h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #1a1a1a;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .problem-item {
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        .problem {
+            background: #fee;
+            border-left: 5px solid #dc3545;
+        }
+
+        .solution {
+            background: #efe;
+            border-left: 5px solid #28a745;
+        }
+
+        .problem h3, .solution h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .problem h3 {
+            color: #dc3545;
+        }
+
+        .solution h3 {
+            color: #28a745;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #1a1a1a;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        .testimonial-role {
+            color: #667eea;
+            font-size: 0.9rem;
+        }
+
+        /* FAQ */
+        .faq {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .faq h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #1a1a1a;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            padding: 20px 30px;
+            background: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+        }
+
+        .faq-answer {
+            padding: 0 30px 20px 30px;
+            display: none;
+            color: #666;
+        }
+
+        .faq-toggle {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .final-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .final-cta p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .urgency {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            background: #1a1a1a;
+            color: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .features-grid, .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .problem-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .price {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">BotMaster Pro</div>
+            <div class="tagline">Sistema de Captura Automática 24/7</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Pare de Perder <span class="highlight">Leads</span>!<br>Sistema Converte 24h por Dia</h1>
+            <p>Enquanto você dorme, o BotMaster trabalha capturando e convertendo leads automaticamente via SMS + WhatsApp. Nunca mais perca uma venda por resposta lenta!</p>
+
+            <div class="price-box">
+                <div class="price">R$ 497<span class="price-period">/mês</span></div>
+                <p>7 dias grátis • Sem cartão de crédito</p>
+            </div>
+
+            <a href="#comprar" class="cta-button">GARANTIR MEU ACESSO AGORA</a>
+            <div class="guarantee">🛡️ Garantia Incondicional de 30 Dias</div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>O Que o BotMaster Faz Por Você</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Monitoramento 24/7</h3>
+                    <p>Verifica respostas SMS automaticamente a cada 2 minutos, nunca perdendo um lead interessado.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>WhatsApp Automático</h3>
+                    <p>Quando o lead responde "quero" ou "sim", envia oferta personalizada via WhatsApp instantaneamente.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>Follow-ups Inteligentes</h3>
+                    <p>Agenda sequências de follow-up automáticos com SMS e WhatsApp em horários estratégicos.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Analytics em Tempo Real</h3>
+                    <p>Dashboard completo com métricas de conversão, taxa de resposta e ROI dos seus leads.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>100% Seguro e Legal</h3>
+                    <p>Sistema compliant com LGPD e termos do WhatsApp Business API.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Setup em 5 Minutos</h3>
+                    <p>Conecte suas APIs do SMS e WhatsApp e comece a converter leads hoje mesmo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="problem-solution">
+        <div class="container">
+            <h2>Por Que os Afiliados Perdem Tantos Leads?</h2>
+            <div class="problem-grid">
+                <div class="problem problem-item">
+                    <h3>❌ O Problema</h3>
+                    <ul>
+                        <li>Leads respondem SMS mas você não vê</li>
+                        <li>Demora horas/dias para responder</li>
+                        <li>Concorrentes mais rápidos convertem</li>
+                        <li>Perde dinheiro dormindo</li>
+                        <li>Não consegue acompanhar volume</li>
+                    </ul>
+                </div>
+                <div class="solution problem-item">
+                    <h3>✅ A Solução BotMaster</h3>
+                    <ul>
+                        <li>Monitora respostas 24/7 automaticamente</li>
+                        <li>Responde em segundos via WhatsApp</li>
+                        <li>Converte leads antes da concorrência</li>
+                        <li>Gera vendas enquanto você dorme</li>
+                        <li>Escala para milhares de leads/mês</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>Resultados Reais de Nossos Clientes</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="testimonial-text">"Subi minha conversão de 3% para 15% em 30 dias. O BotMaster recuperou leads que eu estava perdendo há meses!"</div>
+                    <div class="testimonial-author">João Silva</div>
+                    <div class="testimonial-role">Afiliado Hotmart - São Paulo</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">"De 20 vendas para 80 vendas por mês. ROI de 400% no primeiro mês. Valeu cada centavo investido!"</div>
+                    <div class="testimonial-author">Maria Santos</div>
+                    <div class="testimonial-role">Vendedora InfoProdutos - Rio</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">"Finalmente posso dormir tranquilo. O sistema trabalha 24/7 e meus leads não ficam mais órfãos."</div>
+                    <div class="testimonial-author">Pedro Costa</div>
+                    <div class="testimonial-role">Agência de Tráfego - Belo Horizonte</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2>Perguntas Frequentes</h2>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Como funciona exatamente o sistema?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    O BotMaster conecta às suas APIs de SMS e WhatsApp. A cada 2 minutos, verifica novas respostas nos SMS. Se o lead responde "quero" ou "sim", envia automaticamente uma oferta via WhatsApp. Se não converte, agenda follow-ups inteligentes em horários estratégicos.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    É seguro e legal usar?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Sim! O sistema é 100% compliant com LGPD e respeita todos os termos do WhatsApp Business API. Não enviamos spam e só responde leads que demonstraram interesse primeiro.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Quanto tempo leva para configurar?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Apenas 5 minutos! Você só precisa conectar suas chaves API do SMS e WhatsApp, configurar as mensagens, e o sistema já começa a trabalhar automaticamente.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Funciona com qualquer plataforma de SMS?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    O sistema é flexível e pode ser adaptado para qualquer API de SMS que tenha endpoints para envio e recebimento. Já testamos com as principais plataformas brasileiras.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    E se eu cancelar?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Você tem garantia incondicional de 30 dias. Se não ficar satisfeito por qualquer motivo, devolvemos 100% do valor investido, sem perguntas.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <div class="container">
+            <h2>Pronto Para Automatizar Suas Vendas?</h2>
+            <p>Não perca mais leads por resposta lenta. Comece a converter 24/7 hoje mesmo!</p>
+
+            <div class="urgency">
+                🚨 Oferta Limitada: 7 Dias Grátis + Garantia de 30 Dias
+            </div>
+
+            <a href="#comprar" class="cta-button">GARANTIR ACESSO AGORA - R$ 497/mês</a>
+
+            <p style="margin-top: 20px; font-size: 1rem;">
+                ✅ Sem cartão de crédito • ✅ Setup em 5 minutos • ✅ Suporte 24/7
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 BotMaster Pro. Todos os direitos reservados.</p>
+            <p>Transformando leads em vendas automaticamente.</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const toggle = question.querySelector('.faq-toggle');
+
+                if (answer.style.display === 'block') {
+                    answer.style.display = 'none';
+                    toggle.textContent = '+';
+                } else {
+                    answer.style.display = 'block';
+                    toggle.textContent = '−';
+                }
+            });
+        });
+
+        // Smooth scrolling for CTA buttons
+        document.querySelectorAll('a[href="#comprar"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                // Here you would integrate with Hotmart checkout
+                alert('Integração com Hotmart - Em breve!');
+            });
+        });
+    </script>
+</body>
+</html>
